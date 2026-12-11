@@ -52,8 +52,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/images/linkedin-banner.jpg",
-        width: 1344,
-        height: 756,
+        width: 1024,
+        height: 576,
         alt: "Siwar Lahmar — Développeuse Front-End Senior",
       },
     ],
