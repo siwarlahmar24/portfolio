@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Siwar Lahmar | Développeuse Front-End Senior (Vue, Next)",
   description:
-    "Développeuse Front-End Senior (6+ ans) : Vue.js, Nuxt, Next.js et TypeScript. Création de CRM, e-commerce et sites headless optimisés SEO & Core Web Vitals.",
+    "Développeuse Front-End Senior (6+ ans) : Vue.js, React, Nuxt, Next.js & TypeScript. CRM, e-commerce et SEO technique / Core Web Vitals.",
   alternates: {
     canonical: "/",
   },
@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     "Siwar Lahmar",
     "Développeuse Front-End Senior",
     "Vue.js",
+    "React",
     "Nuxt",
     "Next.js",
     "TypeScript",
@@ -46,14 +47,23 @@ export const metadata: Metadata = {
     url: "/",
     title: "Siwar Lahmar | Développeuse Front-End Senior",
     description:
-      "6+ ans d'expérience en Vue.js, Nuxt, Next.js et TypeScript. CRM, e-commerce et sites headless optimisés SEO & Core Web Vitals.",
+      "6+ ans d'expérience en Vue.js, React, Nuxt, Next.js et TypeScript. CRM, e-commerce et sites headless optimisés SEO & Core Web Vitals.",
     siteName: "Portfolio Siwar Lahmar",
+    images: [
+      {
+        url: "/images/linkedin-banner.jpg",
+        width: 1344,
+        height: 756,
+        alt: "Siwar Lahmar — Développeuse Front-End Senior",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Siwar Lahmar | Développeuse Front-End Senior",
     description:
-      "Spécialisée en Vue.js, Nuxt, Next.js, TypeScript, SEO technique et Core Web Vitals.",
+      "Spécialisée en Vue.js, React, Nuxt, Next.js, TypeScript, SEO technique et Core Web Vitals.",
+    images: ["/images/linkedin-banner.jpg"],
   },
   robots: {
     index: true,

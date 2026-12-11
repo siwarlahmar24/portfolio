@@ -2,7 +2,17 @@
 
 import { useState } from "react";
 
-export function CopyEmailButton({ email }: { email: string }) {
+interface CopyEmailButtonProps {
+  email: string;
+  label: string;
+  copiedLabel: string;
+}
+
+export function CopyEmailButton({
+  email,
+  label,
+  copiedLabel,
+}: CopyEmailButtonProps) {
   const [copied, setCopied] = useState(false);
 
   async function handleCopy() {
@@ -42,7 +52,7 @@ export function CopyEmailButton({ email }: { email: string }) {
           />
         )}
       </svg>
-      <span>{copied ? "Email copié !" : "Copier l'email"}</span>
+      <span>{copied ? copiedLabel : label}</span>
     </button>
   );
 }

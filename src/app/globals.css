@@ -73,6 +73,26 @@ body {
   }
 }
 
+@keyframes drift-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(18px, -24px, 0) rotate(10deg);
+  }
+}
+
+@keyframes drift-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-22px, 20px, 0) rotate(-12deg);
+  }
+}
+
 .animate-float-slow {
   animation: float-slow 7s ease-in-out infinite;
 }
@@ -81,12 +101,22 @@ body {
   animation: fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+.animate-drift-a {
+  animation: drift-a 12s ease-in-out infinite;
+}
+
+.animate-drift-b {
+  animation: drift-b 15s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
   .animate-float-slow,
-  .animate-fade-up {
+  .animate-fade-up,
+  .animate-drift-a,
+  .animate-drift-b {
     animation: none;
   }
 }
