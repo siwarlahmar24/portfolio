@@ -148,7 +148,7 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioContent> = {
     },
     stats: [
       { value: "6+ ans", label: "Expérience Front-End" },
-      { value: "9+", label: "CRM & Sites en production" },
+      { value: "10+", label: "CRM & Sites en production" },
       { value: "SEO & CWV", label: "Lighthouse & EcoIndex" },
       { value: "Agile", label: "Scrum & Kanban" },
     ],
@@ -311,6 +311,28 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioContent> = {
         stack: ["Next.js", "TypeScript", "WordPress Headless", "JSON-LD", "EcoIndex"],
       },
       {
+        title: "Job Tracker — Suivi de Candidatures",
+        category: "React · Application Web",
+        links: [
+          {
+            label: "job-tracker-virid-six.vercel.app",
+            url: "https://job-tracker-virid-six.vercel.app",
+          },
+          {
+            label: "GitHub",
+            url: "https://github.com/siwarlahmar24/job-tracker",
+          },
+        ],
+        summary:
+          "Application fullstack de suivi de candidatures développée en React 18 et Redux Toolkit, adossée à Supabase (PostgreSQL, Auth, Storage) avec mode démo interactif.",
+        impact: [
+          "Authentification multi-utilisateurs (RLS), CRUD complet, filtres en temps réel et sélecteurs mémoïsés",
+          "Calendrier interactif drag-and-drop (sélection de périodes, sync Google Calendar), rappels de relance J+7 et notifications in-app",
+          "Stockage sécurisé de CV PDF par défaut, documents et avatar (Supabase Storage), export CSV, mode sombre et bilingue FR/EN",
+        ],
+        stack: ["React 18", "Redux Toolkit", "Supabase", "PostgreSQL", "Vercel"],
+      },
+      {
         title: "Evodemandes — CRM Immobilier",
         category: "Vue 3 · Application Métier",
         links: [{ label: "evodemandes.com", url: "https://evodemandes.com" }],
@@ -391,6 +413,8 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioContent> = {
           "Nuxt.js / Nuxt 4",
           "Next.js (App Router)",
           "React",
+          "Redux Toolkit",
+          "React Router",
           "TypeScript",
           "JavaScript (ES6+)",
           "Pinia",
@@ -430,6 +454,8 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioContent> = {
           "WordPress (headless)",
           "API Symfony & Laravel",
           "Odoo CRM (JSON-RPC)",
+          "Supabase (Auth, RLS, Storage)",
+          "PostgreSQL",
           "Brevo (API v3, SMTP, Newsletters)",
           "Microsoft Graph API",
           "Azure AD / OAuth 2.0",
@@ -542,7 +568,7 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioContent> = {
     },
     stats: [
       { value: "6+ yrs", label: "Front-End Experience" },
-      { value: "9+", label: "Production CRMs & Sites" },
+      { value: "10+", label: "Production CRMs & Sites" },
       { value: "SEO & CWV", label: "Lighthouse & EcoIndex" },
       { value: "Agile", label: "Scrum & Kanban" },
     ],
@@ -705,6 +731,28 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioContent> = {
         stack: ["Next.js", "TypeScript", "WordPress Headless", "JSON-LD", "EcoIndex"],
       },
       {
+        title: "Job Tracker — Application Tracker",
+        category: "React · Web Application",
+        links: [
+          {
+            label: "job-tracker-virid-six.vercel.app",
+            url: "https://job-tracker-virid-six.vercel.app",
+          },
+          {
+            label: "GitHub",
+            url: "https://github.com/siwarlahmar24/job-tracker",
+          },
+        ],
+        summary:
+          "Fullstack job application tracker built with React 18 and Redux Toolkit, backed by Supabase (PostgreSQL, Auth, Storage) with an interactive demo mode.",
+        impact: [
+          "Multi-user authentication (RLS), full CRUD, real-time filters and memoized selectors",
+          "Interactive drag-and-drop calendar (date range selection, Google Calendar sync), D+7 follow-up reminders & in-app notifications",
+          "Secure default PDF resume, document and avatar storage (Supabase Storage), CSV export, dark mode and bilingual FR/EN",
+        ],
+        stack: ["React 18", "Redux Toolkit", "Supabase", "PostgreSQL", "Vercel"],
+      },
+      {
         title: "Evodemandes — Real Estate CRM",
         category: "Vue 3 · Business App",
         links: [{ label: "evodemandes.com", url: "https://evodemandes.com" }],
@@ -785,6 +833,8 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioContent> = {
           "Nuxt.js / Nuxt 4",
           "Next.js (App Router)",
           "React",
+          "Redux Toolkit",
+          "React Router",
           "TypeScript",
           "JavaScript (ES6+)",
           "Pinia",
@@ -824,6 +874,8 @@ export const PORTFOLIO_CONTENT: Record<Locale, PortfolioContent> = {
           "WordPress (headless)",
           "Symfony & Laravel APIs",
           "Odoo CRM (JSON-RPC)",
+          "Supabase (Auth, RLS, Storage)",
+          "PostgreSQL",
           "Brevo (API v3, SMTP, Newsletters)",
           "Microsoft Graph API",
           "Azure AD / OAuth 2.0",
